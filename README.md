@@ -43,4 +43,4 @@ y abrir <http://localhost:8000>. (También sirve la extensión *Live Server* de 
 
 ## Uso de inteligencia artificial
 
-Este proyecto se desarrolló con ayuda de inteligencia artificial, concretamente **Claude** (Anthropic), usado mediante Claude Code. La IA apoyó la escritura del código (simulación Gray-Scott en shaders, lector OBJ, iluminación de Phong e interfaz), la depuración y esta documentación. Todo el resultado fue revisado y probado por el autor.
+Este proyecto se desarrolló con ayuda de inteligencia artificial, concretamente **Claude** (Anthropic), usado mediante Claude Code. Todo el resultado fue revisado y probado por el autor.
