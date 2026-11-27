@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mario de Turing</title>
+  <link rel="stylesheet" href="style.css">  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.1/p5.min.js"></script>
+  <script src="shaders.js"></script>
+  <script src="sketch.js"></script>
+</head>
+<body>
+  <main id="canvas-wrap">
+    <div id="loading">Cargando Mario.obj…</div>
+    <div id="hud-label">Textura de Turing · pinta aquí con el mouse</div>
+    <div id="help">Arrastra: rotar · Rueda: zoom · Clic derecho: mover</div>
+  </main>
+  <aside id="panel">
+    <h1>Reacción–difusión de Turing</h1>
+    <p class="intro">Modelo de Gray-Scott simulado en la GPU, aplicado como textura UV al modelo de Mario e iluminado con Phong.</p>
+  </aside>
+</body>
+</html>
